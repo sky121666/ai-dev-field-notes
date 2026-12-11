@@ -24,6 +24,7 @@
 | 视频工作流 | [不露脸口播先验三秒样片，再渲整条](notes/vaneailab/approve-a-three-second-video-sample.md) | 在实际目标尺寸试听并检查文字有没有裁切，字幕与停顿是否吻合；明确全片哪些是实景、哪些只是示意。 | 不叫韦恩 · 作者公开配套文档已核 |
 | 图片交付 | [把原图、模拟预览和发布素材分开验收](notes/vaneailab/proof-preview-before-export.md) | 区分三类文件；固定一组输入跑导出并查看最终文件而不是只看预览；主体、文字、透明/裁切边缘可逐项查。 | 不叫韦恩 · 作者公开配套文档已核 |
 | 角色一致性 | [做动态表情包先锁角色，再批量生成动作](notes/vaneailab/validate-sticker-identity-before-batching.md) | 两个动作都能辨认出同一个角色；循环末尾不突跳；背景与主体分离；输出文件能在目标会话里播放。 | 不叫韦恩 · 作者公开配套文档已核 |
+| UI 交互验收 | [把“做得高级一点”改写为可验收的交互要求](notes/vaneailab/write-testable-ui-interaction-briefs.md) | 把“跟手”变成可复现的动作、状态和反例，再校验改前改后。 | 不叫韦恩 · 作者配套指南已核 |
 <!-- notes:index:end -->
 
 完整的已发现历史来源见 [11 月至 12 月清单](archive/2026-11-01-to-2026-12-11.md)，其中仅有标题或预览的条目不等于可执行方法。
