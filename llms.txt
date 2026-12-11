@@ -22,4 +22,5 @@
 - [不露脸口播先验三秒样片，再渲整条](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/approve-a-three-second-video-sample.md): 视频工作流。文字、配音、画面没对齐就渲完整视频，字幕溢出或节奏错一次就全片返工。 证据：作者公开配套文档已核。 来源 ID：x:2119460912361013524。
 - [把原图、模拟预览和发布素材分开验收](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/proof-preview-before-export.md): 图片交付。把画廊示例或界面合成预览当成上传原图，裁切后人物主体和文字被遮住。 证据：作者公开配套文档已核。 来源 ID：x:2122990416215863600。
 - [做动态表情包先锁角色，再批量生成动作](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/validate-sticker-identity-before-batching.md): 角色一致性。一次生成完整套图常见角色变脸、透明边脏、动作只在晃动整张画面。 证据：作者公开配套文档已核。 来源 ID：x:2119777686591795439。
+- [把“做得高级一点”改写为可验收的交互要求](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/write-testable-ui-interaction-briefs.md): 滑块、按压反馈、动效连点、键盘路径。产出：交互验收卡、改前改后观察与反例。证据：作者公开配套指南已核；原创练习未实测。 来源 ID：x:2131298181812220215。
 <!-- agent:index:end -->
