@@ -14,6 +14,7 @@
 | UI 工程 | [用真实渲染和状态联动验收多屏 UI](notes/vaneailab/x-2130953227210572166.md) | 把视觉约束、操作状态和跨屏联动变成验收项 | 不叫韦恩 · 原文已读 |
 | UI 评审 | [用负对照识别 UI 评审虚高](notes/theo/yt-xq0eB8vxeqk.md) | 用重复基线和真实操作验证评价 | Theo · YouTube 自动字幕已核 |
 | 性能验证 | [先量对场景，再让 Agent 冲高目标](notes/theo/yt-DkNUoPbqdQ4.md) | 对准真实复现路径建立基准，区分探索与可合并改动 | Theo · YouTube 自动字幕已读 |
+| Agent 工程 | [让规则在出错时生效，而不是每次开工都注入](notes/lauren/talk-O_zcc6Xl12g.md) | 对照真实案例把规则迁到 API、检查或按需 Skill | Lauren · 主办方稿与幻灯片已核 |
 <!-- notes:index:end -->
 
 完整的已发现历史来源见 [11 月至 12 月清单](archive/2026-11-01-to-2026-12-11.md)，其中仅有标题或预览的条目不等于可执行方法。
