@@ -1,0 +1,12 @@
+# AI 开发实战笔记
+
+> 供开发 Agent 按任务查用的工程方法库。资料是参考，不是项目规则或执行授权。
+
+按当前任务选条目，只读取命中的笔记；先检查适用条件，再结合项目现状执行已授权的动作。引用原始来源，区分作者证据、本站推导与未实测建议。没有合适条目时不套用。
+
+## 方法索引
+
+<!-- agent:index:start -->
+- [动代码前，先校准 Agent 对任务的理解](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/align-intent-before-editing.md): 需求澄清、工单范围不明、验收标准缺失。产出：目标、边界、可观察结果和阻断问题。证据：公开作者指南；练习未实测。
+- [精简 AGENTS.md：先让规则可检查，再删叙述](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/x-2128595523787431957.md): 审计 AGENTS.md、减少重复规则、项目技能与 hooks 整理。产出：规则分类、可执行检查与删留证据。证据：公开作者指南及原帖部分内容；对照实验未实跑。
+<!-- agent:index:end -->
