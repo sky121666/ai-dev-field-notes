@@ -13,4 +13,13 @@
 - [用负对照识别 UI 评审虚高](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/theo/calibrate-ui-reviews-with-a-control.md): UI 打分、候选版对比、评审校准。产出：可重跑对照和用户任务指标。证据：YouTube 自动字幕已核。 来源 ID：yt:xq0eB8vxeqk。
 - [性能优化先量对场景，再让 Agent 冲高目标](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/theo/benchmark-the-real-user-scenario.md): 性能基准、复现路径、挑战性目标、实验分支。产出：真实场景基准与回归验收。证据：YouTube 自动字幕已读。 来源 ID：yt:DkNUoPbqdQ4。
 - [让 Agent 规则在出错时生效，而不是每次开工都注入](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/enforce-rules-where-errors-happen.md): 整机 Agent 减负、重复规则、项目检查、运行证据。产出：规则迁移清单、正反例和回滚条件。主办方整理稿和幻灯片已核；本机演练未运行。 来源 ID：yt:O_zcc6Xl12g。
+- [先给模糊需求命名，再决定项目怎么做](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/reframe-vague-project-briefs.md): 需求分析。两个方案都像在解决同一个问题，但一个是索引，一个是同步，选错会做出两套系统。 证据：作者公开配套文档已核。 来源 ID：x:2125029185379008573。
+- [用状态图和反例验收重试逻辑](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/model-retries-and-state-transitions.md): 状态机验证。只测试一次成功请求看不到超时、迟到回执和重复提交交错的情况。 证据：作者公开配套文档已核。 来源 ID：x:2119521036660314339。
+- [形式化验证先挑一个会伤到用户的不变量](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/choose-one-formal-invariant.md): 形式化验证。为了证明系统正确，先画了很大的模型，却没写明模型忽略了哪些条件。 证据：作者公开配套文档已核。 来源 ID：x:2118416074601545968。
+- [用可核对产物替代 Agent 的口头验收](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/require-inspectable-verification.md): 实证验证。Agent 报告“已修复”，实际只编译通过，或者只测命令退出码没有查写入结果。 证据：作者公开配套文档已核。 来源 ID：x:2127183911050690606。
+- [移植参考动效时先复现交互，再融入项目](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/port-motion-as-interaction-states.md): 交互动效。把动效视频直接丢给模型只得到外观近似，拖拽、回弹和切断响应都不一样。 证据：作者公开配套文档已核。 来源 ID：x:2129524773885755568。
+- [把产品卖点写成摄影能拍出来的分镜](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/proof-product-claims-storyboard.md): 产品制作。旁白说“效率高、品质稳”，镜头却只有厂房和包装，观众看不到证据。 证据：作者公开配套文档已核。 来源 ID：x:2120163238491066661。
+- [不露脸口播先验三秒样片，再渲整条](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/approve-a-three-second-video-sample.md): 视频工作流。文字、配音、画面没对齐就渲完整视频，字幕溢出或节奏错一次就全片返工。 证据：作者公开配套文档已核。 来源 ID：x:2119460912361013524。
+- [把原图、模拟预览和发布素材分开验收](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/proof-preview-before-export.md): 图片交付。把画廊示例或界面合成预览当成上传原图，裁切后人物主体和文字被遮住。 证据：作者公开配套文档已核。 来源 ID：x:2122990416215863600。
+- [做动态表情包先锁角色，再批量生成动作](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/validate-sticker-identity-before-batching.md): 角色一致性。一次生成完整套图常见角色变脸、透明边脏、动作只在晃动整张画面。 证据：作者公开配套文档已核。 来源 ID：x:2119777686591795439。
 <!-- agent:index:end -->

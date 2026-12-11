@@ -15,6 +15,15 @@
 | UI 评审 | [用负对照识别 UI 评审虚高](notes/theo/calibrate-ui-reviews-with-a-control.md) | 用重复基线和真实操作验证评价 | Theo · YouTube 自动字幕已核 |
 | 性能验证 | [性能优化先量对场景，再让 Agent 冲高目标](notes/theo/benchmark-the-real-user-scenario.md) | 对准真实复现路径建立基准，区分探索与可合并改动 | Theo · YouTube 自动字幕已读 |
 | Agent 工程 | [让 Agent 规则在出错时生效，而不是每次开工都注入](notes/lauren/enforce-rules-where-errors-happen.md) | 对照真实案例把规则迁到 API、检查或按需 Skill | Lauren · 主办方稿与幻灯片已核 |
+| 需求分析 | [先给模糊需求命名，再决定项目怎么做](notes/lauren/reframe-vague-project-briefs.md) | 同一条歧义得到不同验收结果；交给另一个人，他不看讨论也能判断该做哪个。 | Lauren Tan · 作者公开配套文档已核 |
+| 状态机验证 | [用状态图和反例验收重试逻辑](notes/lauren/model-retries-and-state-transitions.md) | 演示一个故意删除保护的版本如何失败；通过结果写明模型范围和未覆盖的外部行为。 | Lauren Tan · 作者公开配套文档已核 |
+| 形式化验证 | [形式化验证先挑一个会伤到用户的不变量](notes/lauren/choose-one-formal-invariant.md) | 报告具体性质、模型边界、绑定的代码位置、故意破坏的失败结果；能用几句业务语言解释反例。 | Lauren Tan · 作者公开配套文档已核 |
+| 实证验证 | [用可核对产物替代 Agent 的口头验收](notes/lauren/require-inspectable-verification.md) | 至少能指出可重跑的入口、原失败、修后观察结果。只编译过不能声称用户路径已验收。 | Lauren Tan · 作者公开配套文档已核 |
+| 交互动效 | [移植参考动效时先复现交互，再融入项目](notes/vaneailab/port-motion-as-interaction-states.md) | 快速往返操作不跳帧到旧状态；指针离开与键盘路径都有正确结果；减少动态效果时依然可用；帧率以目标设备实测。 | 不叫韦恩 · 作者公开配套文档已核 |
+| 产品制作 | [把产品卖点写成摄影能拍出来的分镜](notes/vaneailab/proof-product-claims-storyboard.md) | 现场人员拿到分镜能拍摄；每句具体主张对应画面或获授权证据，拍不到的提前备选，不用视频特效假装检测。 | 不叫韦恩 · 作者公开配套文档已核 |
+| 视频工作流 | [不露脸口播先验三秒样片，再渲整条](notes/vaneailab/approve-a-three-second-video-sample.md) | 在实际目标尺寸试听并检查文字有没有裁切，字幕与停顿是否吻合；明确全片哪些是实景、哪些只是示意。 | 不叫韦恩 · 作者公开配套文档已核 |
+| 图片交付 | [把原图、模拟预览和发布素材分开验收](notes/vaneailab/proof-preview-before-export.md) | 区分三类文件；固定一组输入跑导出并查看最终文件而不是只看预览；主体、文字、透明/裁切边缘可逐项查。 | 不叫韦恩 · 作者公开配套文档已核 |
+| 角色一致性 | [做动态表情包先锁角色，再批量生成动作](notes/vaneailab/validate-sticker-identity-before-batching.md) | 两个动作都能辨认出同一个角色；循环末尾不突跳；背景与主体分离；输出文件能在目标会话里播放。 | 不叫韦恩 · 作者公开配套文档已核 |
 <!-- notes:index:end -->
 
 完整的已发现历史来源见 [11 月至 12 月清单](archive/2026-11-01-to-2026-12-11.md)，其中仅有标题或预览的条目不等于可执行方法。
