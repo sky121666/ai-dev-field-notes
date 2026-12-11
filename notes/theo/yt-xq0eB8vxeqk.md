@@ -27,6 +27,6 @@
 用同一组友链数据匿名比较两个布局，并加一份完全相同的基线。让未参与设计的人找一个名字容易混淆的站点并打开正确域名，记录用时和误点。这是本站建议，未实际执行。
 
 ## 来源与证据
-- [Theo · YouTube](https://www.youtube.com/watch?v=xq0eB8vxeqk)，[可查时间点的第三方字幕转录](https://ainotes.us/summary/agents-sucked-at-ui-until-today) 已读，未逐段听校；YouTube 显示日期为 2026-11-03。
+- [Theo · YouTube](https://www.youtube.com/watch?v=xq0eB8vxeqk)，已用 YouTube 英文自动字幕核对两个时间点，未逐段听校；YouTube 显示日期为 2026-11-03。
 - **作者展示的现象：** 约 15:19 更换评审参考上下文影响了同一改动的评分；约 20:03 没变的参考图也被打得更高。
 - **本站补充：** 匿名比较、重复基线与真实用户任务是本笔记的验收建议，不是视频声称实测过的结论。
