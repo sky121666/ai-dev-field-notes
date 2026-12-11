@@ -11,7 +11,11 @@
 | --- | --- | --- | --- |
 | 需求对齐 | [动代码前，先校准 Agent 对任务的理解](notes/lauren/align-intent-before-editing.md) | 让 Agent 开工前复述目标、范围和完成标准 | Lauren · pstack 指南已读 |
 | Agent 配置 | [精简 AGENTS.md：先让规则可检查，再删叙述](notes/lauren/x-2128595523787431957.md) | 区分该自动检查的规则和该保留的判断，并用三组对照决定删留 | Lauren · pstack 技能已读，X 可见正文已核 |
+| UI 工程 | [用真实渲染和状态联动验收多屏 UI](notes/vaneailab/x-2130953227210572166.md) | 把视觉约束、操作状态和跨屏联动变成验收项 | 不叫韦恩 · 原文已读 |
+| UI 评审 | [用负对照识别 UI 评审虚高](notes/theo/yt-xq0eB8vxeqk.md) | 用重复基线和真实操作验证评价 | Theo · 公开字幕转录已读 |
 <!-- notes:index:end -->
+
+完整的已发现历史来源见 [11 月至 12 月清单](archive/2026-11-01-to-2026-12-11.md)，其中仅有标题或预览的条目不等于可执行方法。
 
 ## 每篇怎么读
 
