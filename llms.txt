@@ -9,4 +9,6 @@
 <!-- agent:index:start -->
 - [动代码前，先校准 Agent 对任务的理解](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/align-intent-before-editing.md): 需求澄清、工单范围不明、验收标准缺失。产出：目标、边界、可观察结果和阻断问题。证据：公开作者指南；练习未实测。
 - [精简 AGENTS.md：先让规则可检查，再删叙述](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/x-2128595523787431957.md): 审计 AGENTS.md、减少重复规则、项目技能与 hooks 整理。产出：规则分类、可执行检查与删留证据。证据：公开作者指南及原帖部分内容；对照实验未实跑。
+- [用真实渲染和状态联动验收多屏 UI](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/x-2130953227210572166.md): 多屏 App、模板感、跨屏交互、浏览器验收。产出：状态表、截图和异常清单。证据：作者原文已读。
+- [用负对照识别 UI 评审虚高](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/theo/yt-xq0eB8vxeqk.md): UI 打分、候选版对比、评审校准。产出：可重跑对照和用户任务指标。证据：公开第三方字幕转录已读。
 <!-- agent:index:end -->
