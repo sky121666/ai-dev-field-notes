@@ -1,4 +1,7 @@
-# 动代码前，先校准 Agent 对任务的理解
+# 让 Agent 在动代码前对齐目标、边界和验收
+
+**原始来源：** [打开 pstack 原始指南（不是 X 帖）](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/02-poteto-mode.md)  
+**来源 ID：** `docs:pstack-poteto-mode`
 
 > **任务匹配：** 需求散落、任务边界不明、验收标准不清楚。
 > **预期产出：** 目标、改动边界、可观察的完成结果、需要澄清的分歧。
