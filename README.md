@@ -25,6 +25,7 @@
 | 图片交付 | [把原图、模拟预览和发布素材分开验收](notes/vaneailab/proof-preview-before-export.md) | 区分三类文件；固定一组输入跑导出并查看最终文件而不是只看预览；主体、文字、透明/裁切边缘可逐项查。 | 不叫韦恩 · 作者公开配套文档已核 |
 | 角色一致性 | [做动态表情包先锁角色，再批量生成动作](notes/vaneailab/validate-sticker-identity-before-batching.md) | 两个动作都能辨认出同一个角色；循环末尾不突跳；背景与主体分离；输出文件能在目标会话里播放。 | 不叫韦恩 · 作者公开配套文档已核 |
 | UI 交互验收 | [把“做得高级一点”改写为可验收的交互要求](notes/vaneailab/write-testable-ui-interaction-briefs.md) | 把“跟手”变成可复现的动作、状态和反例，再校验改前改后。 | 不叫韦恩 · 作者配套指南已核 |
+| 回归测试 | [把偶发故障变成可回放的回归测试](notes/lauren/turn-rare-failures-into-replayable-tests.md) | 把一次偶发故障固定成改前失败、改后通过的回放。 | Lauren · X 公开索引正文已核，练习未实跑 |
 <!-- notes:index:end -->
 
 完整的已发现历史来源见 [11 月至 12 月清单](archive/2026-11-01-to-2026-12-11.md)，其中仅有标题或预览的条目不等于可执行方法。
