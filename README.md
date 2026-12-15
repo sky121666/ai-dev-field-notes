@@ -27,6 +27,7 @@
 | UI 交互验收 | [把“做得高级一点”改写为可验收的交互要求](notes/vaneailab/write-testable-ui-interaction-briefs.md) | 把“跟手”变成可复现的动作、状态和反例，再校验改前改后。 | 不叫韦恩 · 作者配套指南已核 |
 | 回归测试 | [把偶发故障变成可回放的回归测试](notes/lauren/turn-rare-failures-into-replayable-tests.md) | 把一次偶发故障固定成改前失败、改后通过的回放。 | Lauren · X 公开索引正文已核，练习未实跑 |
 | 阅读体验 | [给文章加脚注和目录时，别让读者丢了正在读的位置](notes/vaneailab/preserve-reading-position-in-article-interactions.md) | 验收脚注开关、目录跳转及键盘焦点是否保住阅读位置 | 不叫韦恩 · 原帖可见正文已核，练习未实跑 · 来源 ID：x:2132326279630438408 |
+| 视频时间轴 | [让视频预览和导出共用同一个时间轴](notes/vaneailab/render-video-from-timeline-time.md) | 用乱序取帧和短片抽查检验预览、导出是否一致 | 不叫韦恩 · 文章正文已核，练习未实跑 · 来源 ID：x:2132842704702935358 |
 <!-- notes:index:end -->
 
 完整的已发现历史来源见 [11 月至 12 月清单](archive/2026-11-01-to-2026-12-11.md)，其中仅有标题或预览的条目不等于可执行方法。
