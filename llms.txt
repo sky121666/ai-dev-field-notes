@@ -25,4 +25,5 @@
 - [把“做得高级一点”改写为可验收的交互要求](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/write-testable-ui-interaction-briefs.md): 滑块、按压反馈、动效连点、键盘路径。产出：交互验收卡、改前改后观察与反例。证据：作者公开配套指南已核；原创练习未实测。 来源 ID：x:2131298181812220215。
 - [把偶发故障变成可回放的回归测试](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/turn-rare-failures-into-replayable-tests.md): 偶发交互、随机失败、请求时序。产出：最短失败回放与前后回归证据。证据：X 公开索引正文已核，练习未实跑。 来源 ID：x:2131783153215766591。
 - [给文章加脚注和目录时，别让读者丢了正在读的位置](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/preserve-reading-position-in-article-interactions.md): 博客脚注、目录跳转、阅读位置、焦点归还、窄屏回退。产出：阅读位置规则表与桌面、窄屏、键盘验收。证据：原帖可见正文已核；原创练习未实跑。 来源 ID：x:2132326279630438408。
+- [让视频预览和导出共用同一个时间轴](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/render-video-from-timeline-time.md): 视频时间轴、预览、逐帧导出、确定性渲染。产出：共用渲染入口、乱序取帧对照和短片解码检查。证据：作者文章正文已核；原创练习未实跑。 来源 ID：x:2132842704702935358。
 <!-- agent:index:end -->
