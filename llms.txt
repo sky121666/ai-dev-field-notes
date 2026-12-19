@@ -28,4 +28,5 @@
 - [让视频预览和导出共用同一个时间轴](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/render-video-from-timeline-time.md): 视频时间轴、预览、逐帧导出、确定性渲染。产出：共用渲染入口、乱序取帧对照和短片解码检查。证据：作者文章正文已核；原创练习未实跑。 来源 ID：x:2132842704702935358。
 - [恢复搁置的 Agent 任务前，先验证它还值不值得做](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/theo/check-stale-agent-work-before-resuming.md): 旧会话、过期 PR、多 Agent 交接。产出：状态证据、保留或结束建议、一个下一步。证据：作者公开技能已核；原创练习未实跑。 来源 ID：yt:oOSVfJ3PUIs。
 - [跨平台同步文章时，先验证素材，再写入草稿箱](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/vaneailab/verify-media-before-draft-sync.md): 文章同步、裂图、公众号草稿。产出：素材对应表、失败门槛与待审草稿。证据：作者原文及配套仓库已核；原创练习未实跑。 来源 ID：x:2133902298627666349。
+- [并行 Agent 攒出一批 PR 后，分开评估收益和上线风险](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/theo/review-parallel-agent-prs-by-benefit-and-risk.md): 多 Agent、批量 PR、性能验收、上线风险。产出：绑定提交的决策表与补测清单。证据：公开视频转写；原创练习未实跑。 来源 ID：yt:XR8DKGE-fMM。
 <!-- agent:index:end -->
