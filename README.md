@@ -30,6 +30,7 @@
 | 视频时间轴 | [让视频预览和导出共用同一个时间轴](notes/vaneailab/render-video-from-timeline-time.md) | 用乱序取帧和短片抽查检验预览、导出是否一致 | 不叫韦恩 · 文章正文已核，练习未实跑 · 来源 ID：x:2132842704702935358 |
 | Agent 交接 | [恢复搁置的 Agent 任务前，先验证它还值不值得做](notes/theo/check-stale-agent-work-before-resuming.md) | 核对默认分支和原问题，再决定继续、等待还是建议结束 | Theo · 作者技能已核，练习未实跑 · 来源 ID：yt:oOSVfJ3PUIs |
 | 发布工作流 | [跨平台同步文章时，先验证素材，再写入草稿箱](notes/vaneailab/verify-media-before-draft-sync.md) | 按原文顺序核对素材，缺图先拦截，草稿与发布分开 | 不叫韦恩 · 原文和配套仓库已核，练习未实跑 · 来源 ID：x:2133902298627666349 |
+- [并行 Agent 攒出一批 PR 后，分开评估收益和上线风险](notes/theo/review-parallel-agent-prs-by-benefit-and-risk.md)：独立判断候选改动的收益与上线风险，避免把绿灯或票数当上线证据。
 <!-- notes:index:end -->
 
 完整的已发现历史来源见 [11 月至 12 月清单](archive/2026-11-01-to-2026-12-11.md)，其中仅有标题或预览的条目不等于可执行方法。
