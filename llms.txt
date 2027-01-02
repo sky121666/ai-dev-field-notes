@@ -31,4 +31,5 @@
 - [并行 Agent 攒出一批 PR 后，分开评估收益和上线风险](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/theo/review-parallel-agent-prs-by-benefit-and-risk.md): 多 Agent、批量 PR、性能验收、上线风险。产出：绑定提交的决策表与补测清单。证据：公开视频转写；原创练习未实跑。 来源 ID：yt:XR8DKGE-fMM。
 - [用历史失败样本验证 Agent 配置减负是否真的有效](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/theo/evaluate-agent-settings-from-past-failures.md): Agent 配置减负、历史失败、评测、推理档位。产出：可重复正负样本与质量成本对照。证据：公开视频转写已核；原创练习未实跑。 来源 ID：yt:vndWIXZtD1A。
 - [Agent 历史太占空间：先测旧工具输出是否还有人用，再设计清理](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/theo/measure-tool-output-reuse-before-pruning.md): Agent 历史、数据库膨胀、工具输出、存储保留策略。产出：访问统计、保留规则、可回滚副本实验和恢复/空间对照。证据：作者公开实现 PR 已核；视频字幕未核，原创练习未实跑。 来源 ID：yt:y5oHwVreTn8。
+- [给热点代码算带宽预算：先判断该少搬数据，还是继续调循环](https://raw.githubusercontent.com/sky121666/ai-dev-field-notes/main/notes/lauren/budget-hot-path-memory-traffic.md): 性能优化、内存带宽、帧预算、循环合并。产出：读写量估算表与改动去留标准。证据：公开索引交叉核对，像素等价性抽样已核，整帧性能未测。 来源 ID：x:2139142978375463208。
 <!-- agent:index:end -->
