@@ -33,6 +33,7 @@
 - [并行 Agent 攒出一批 PR 后，分开评估收益和上线风险](notes/theo/review-parallel-agent-prs-by-benefit-and-risk.md)：独立判断候选改动的收益与上线风险，避免把绿灯或票数当上线证据。
 - [用历史失败样本验证 Agent 配置减负是否真的有效](notes/theo/evaluate-agent-settings-from-past-failures.md)：用正负样本和保留样本比较配置，独立记录质量、时间与 token。Theo · 公开视频转写已核，练习未实跑 · 来源 ID：yt:vndWIXZtD1A。
 - [Agent 历史太占空间：先测旧工具输出是否还有人用，再设计清理](notes/theo/measure-tool-output-reuse-before-pruning.md)：先记录旧输出访问与实际依赖，再在副本测试保留规则、恢复和回收空间。Theo · 作者实现 PR 已核；视频字幕与原创练习未核/未实跑 · 来源 ID：yt:y5oHwVreTn8。
+- [给热点代码算带宽预算：先判断该少搬数据，还是继续调循环](notes/lauren/budget-hot-path-memory-traffic.md)：估算整帧读写量，判断是否值得消除中间缓冲。Lauren · 公开索引交叉核对，像素运算已核，性能未实测 · 来源 ID：x:2139142978375463208。
 <!-- notes:index:end -->
 
 完整的已发现历史来源见 [11 月至 12 月清单](archive/2026-11-01-to-2026-12-11.md)，其中仅有标题或预览的条目不等于可执行方法。
